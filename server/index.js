@@ -29,6 +29,11 @@ const defaultUsers = [
     name: "Pablo",
     email: "azamexico630@gmail.com",
     password: "PABLO2222"
+  },
+  {
+    name: "Sammy",
+    email: "sammywinner85@gmail.com",
+    password: "KAMDILIc1#"
   }
 ];
 

@@ -7,7 +7,8 @@ const jwt = require('jsonwebtoken');
 const allowedEmails = [
   'kamdilichukwu2020@gmail.com',
   'ofuanidonald20@gmail.com',
-  'azamexico630@gmail.com'
+  'azamexico630@gmail.com',
+  'sammywinner85@gmail.com'
 ];
 
 exports.requestVerificationCode = async (req, res, next) => {

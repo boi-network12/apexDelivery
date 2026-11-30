@@ -23,7 +23,7 @@ const sendVerificationEmail = async (to, code) => {
     // Define template data
     const templateData = {
       code,
-      dashboardUrl: process.env.DASHBOARD_URL || 'https://www.apexexpress.cfd/dashboard' 
+      dashboardUrl: process.env.DASHBOARD_URL || 'https://www.apex-express.site/dashboard' 
     };
 
     // Generate HTML from template
@@ -67,12 +67,12 @@ const sendShipmentEmail = async (to, trackingId, senderName, receiverName) => {
       recipientAddress: shipment.recipientAddress,
       isComplete: shipment.status === 'complete',
       // status: shipment.status,
-      dashboardUrl: process.env.DASHBOARD_URL || 'https://www.apexexpress.cfd/tracking',
+      dashboardUrl: process.env.DASHBOARD_URL || 'https://www.apex-express.site/tracking',
       logoUrl: process.env.LOGO_URL || 'https://example.com/logo.png', // Add your logo URL
       year: new Date().getFullYear(),
-      unsubscribeUrl: process.env.UNSUBSCRIBE_URL || 'https://www.apexexpress.cfd',
+      unsubscribeUrl: process.env.UNSUBSCRIBE_URL || 'https://www.apex-express.site',
       contactUrl: process.env.CONTACT_URL || 'mailto:apexdelivery64@gmail.com',
-      privacyUrl: process.env.PRIVACY_URL || 'https://www.apexexpress.cfd',
+      privacyUrl: process.env.PRIVACY_URL || 'https://www.apex-express.site',
     };
 
     const html = template(templateData);
@@ -147,12 +147,12 @@ const sendStatusUpdateEmail = async (to, trackingId, receiverName, statusKey, pa
       btcAddress: paymentDetails.btcAddress || '1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa',
       usdtAddress: paymentDetails.usdtAddress || 'T9yD14Nj9j7xAB4dbGeiX9h8unkKHxuWwb',
       giftCardDetails: paymentDetails.giftCardDetails || 'support@apexexpress.cfd',
-      dashboardUrl: process.env.DASHBOARD_URL || 'https://www.apexexpress.cfd/tracking',
+      dashboardUrl: process.env.DASHBOARD_URL || 'https://www.apex-express.site/tracking',
       logoUrl: process.env.LOGO_URL || 'https://example.com/logo.png',
       year: new Date().getFullYear(),
-      unsubscribeUrl: process.env.UNSUBSCRIBE_URL || 'https://www.apexexpress.cfd',
+      unsubscribeUrl: process.env.UNSUBSCRIBE_URL || 'https://www.apex-express.site',
       contactUrl: process.env.CONTACT_URL || 'mailto:apexdelivery64@gmail.com',
-      privacyUrl: process.env.PRIVACY_URL || 'https://www.apexexpress.cfd',
+      privacyUrl: process.env.PRIVACY_URL || 'https://www.apex-express.site',
     };
 
     console.log(`📝 Template data prepared:`, {
