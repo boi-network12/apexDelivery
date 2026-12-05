@@ -1,6 +1,6 @@
-export const API = 'https://apex-delivery-be.vercel.app'
+export const API = 'https://apex-delivery-ten.vercel.app'
 
 // config/api.ts
 // https://apex-delivery-backend-logic.vercel.app
 // https://www.apexexpress.cfd
-// https://apex-delivery-be.vercel.app
+// https://apex-delivery-ten.vercel.app
